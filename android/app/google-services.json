@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609172603240",
+    "project_id": "my-village-34650",
+    "storage_bucket": "my-village-34650.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609172603240:android:7c4d2d4e75bca96f2116dd",
+        "android_client_info": {
+          "package_name": "com.example.my_village"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0rSHsEaCLCtLxG73j_qxxkfm_BJ1ymvs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
